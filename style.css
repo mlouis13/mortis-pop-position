@@ -1,0 +1,52 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh ;
+    background-color: #EBEBEB;
+}
+main{
+    display: flex;
+    background-color: #ffffff;
+    position: absolute;
+    gap: 16px;
+    padding: 24px 64px 24px 24px;
+    border: solid 2px #404040;
+    border-radius: 24px;
+}
+.profiles{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 99999999px;
+    border: solid 5px #404040;
+}
+.write{
+    display: flex;
+    flex-direction: column;
+}
+.vert{
+    width: 42px;
+    height: 42px;
+    background-color: #50F27B;
+    border-radius: 99999px;
+    position: absolute;
+    top: 126px;
+    left: 136px;
+    border: solid 5px #404040;
+}
+.croix{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 62px;
+    height: 62px;
+    position: absolute;
+    background-color: white;
+    left:448px;
+    bottom:170px;
+    border-radius: 99999999px;
+    border: solid 2px #404040;
+    
+
+}
